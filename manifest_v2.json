@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "com.ryan9.focustimer",
+    "restype": "quick_app",
+    "name": "高级番茄钟",
+    "description": "抬腕就能开始的番茄钟。25 分钟里番茄从青到红，完成一颗得一颗番茄币，攒着换 7 款皮肤。\n完全永久免费，包含专注时防止退出功能，保证专注效果，\n番茄钟 / 专注两种模式，息屏不丢进度，数据全部存在本地，不联网。",
+    "preview": [
+      "media/preview-1-main.png",
+      "media/preview-2-stats.png",
+      "media/preview-3-shop.png"
+    ],
+    "icon": "media/icon-480.png",
+    "cover": "media/cover-1200x800.png",
+    "author": [
+      {
+        "name": "Azure114514",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.21.1",
+      "file_name": "downloads/高级番茄钟-1.21.1.rpk",
+      "versionCode": 28
+    },
+    "xmb9p": {
+      "version": "1.21.1",
+      "file_name": "downloads/高级番茄钟-1.21.1.rpk",
+      "versionCode": 28
+    }
+  },
+  "ext": {}
+}
